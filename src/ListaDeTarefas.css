@@ -1,0 +1,82 @@
+.ListaDeTarefas {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(12px);
+
+  padding: 35px;
+  border-radius: 25px;
+
+  box-shadow: 0 15px 40px rgba(255, 215, 0, 0.25);
+  border: 1px solid rgba(255, 215, 0, 0.3);
+
+  width: 320px;
+}
+
+/* Título */
+.ListaDeTarefas h2 {
+  font-size: 1.3rem;
+  font-weight: 400;
+  color: #c9a400;
+  margin-bottom: 15px;
+}
+
+/* Input */
+.ListaDeTarefas input {
+  width: 100%;
+  padding: 10px;
+
+  border: none;
+  border-radius: 10px;
+
+  background: #fff9db;
+  color: #5a4a00;
+
+  margin-bottom: 10px;
+}
+
+/* Botão */
+.ListaDeTarefas button {
+  width: 100%;
+  padding: 10px;
+
+  border: none;
+  border-radius: 10px;
+
+  background: #ffe066;
+  color: #5a4a00;
+
+  cursor: pointer;
+  transition: all 0.2s ease;
+
+  margin-bottom: 15px;
+}
+
+.ListaDeTarefas button:hover {
+  background: #ffd43b;
+  transform: scale(1.03);
+}
+
+/* Lista */
+.ListaDeTarefas ul {
+  list-style: none;
+  padding: 0;
+  width: 100%;
+}
+
+/* Item */
+.ListaDeTarefas li {
+  background: #fff3bf;
+  padding: 10px;
+  border-radius: 10px;
+
+  margin-bottom: 8px;
+
+  color: #5a4a00;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
